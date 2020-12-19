@@ -31,4 +31,7 @@ AutoLISP からダイアログ表示するには DCL ファイルを呼び出し
 
 > * 戻り値 OK=1,キャンセル=2, 中止=3, 再試行=4, 無視=5, はい=6, いいえ=7, 再実行=10, 続行=11
 
-各関数の表示サンプル : https://youtu.be/x2PEBwvjnV4
+
+各関数の表示サンプル（ちょっと古いです。） : https://youtu.be/x2PEBwvjnV4
+細かいところは 別 Wiki もどうぞ。
+https://wiki.gz-labs.net/index.php/%E3%83%80%E3%82%A4%E3%82%A2%E3%83%AD%E3%82%B0%E3%82%A6%E3%82%A3%E3%83%B3%E3%83%89%E3%82%A6(GZ-LIB)
