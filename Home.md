@@ -1,6 +1,6 @@
 Welcome to the gz_msgbox wiki!
 
-AutoCAD や AutoLISP と DCL が利用可能な 互換 CAD （AresCAD,BricsCAD、GstarCAD, IJCAD、IntelliCAD系）で使える各種のメッセージボックス関数たちです。
+AutoCAD や AutoLISP と DCL が利用可能な互換 CAD （AresCAD, BricsCAD, GstarCAD, IJCAD, IntelliCAD系）で使える各種のメッセージボックス関数たちです。
 AutoLISP からダイアログ表示するには DCL ファイルを呼び出しするが常道ですが、処理の仕方や DCL の記述の仕方が初心者にはわかりにくいのでそのあたりを補助します。
 
 なお、GZ:popup は VL関数が使えない CAD では使えません。
