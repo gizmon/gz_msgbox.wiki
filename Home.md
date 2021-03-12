@@ -3,7 +3,7 @@ Welcome to the gz_msgbox wiki!
 AutoCAD や AutoLISP と DCL が利用可能な互換 CAD （AresCAD, BricsCAD, GstarCAD, IJCAD, IntelliCAD系）で使える各種のメッセージボックス関数たちです。
 AutoLISP からダイアログ表示するには DCL ファイルを呼び出しするが常道ですが、処理の仕方や DCL の記述の仕方が初心者にはわかりにくいのでそのあたりを補助します。
 
-なお、gz:lspbrowsefolde と GZ:popup は VL関数が使えない CAD では使えません。
+なお、gz:lspbrowsefolder と GZ:popup は VL関数が使えない CAD では使えません。
 
 ***
 ダイアログの種類 --- 対応する関数
@@ -19,6 +19,7 @@ AutoLISP からダイアログ表示するには DCL ファイルを呼び出し
 * [パスワード入力] --- gz:lspGetPass
 * [Inputbox] --- gz:lspInputBox (ボタンが横にあるタイプ)
 * [Inputbox] --- gz:lspInputBox2 (ボタンが下にあるタイプ)
+* [Inputbox] --- gz:lspInputBox3 (ボタンが下にあるタイプでチェックボックス付き)
 * [Combobox] --- gz:lspComboBox
 * [Listbox] --- gz:lspListBox
 * [Listbox] --- gz:lspListBoxMlti (複数選択可)
