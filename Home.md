@@ -41,7 +41,9 @@ AutoLISP からダイアログ表示するには DCL ファイルを呼び出し
 
 
 
-各関数の表示サンプル（ちょっと古いです。） : https://youtu.be/x2PEBwvjnV4
+各関数の表示サンプル
+イメージ： https://github.com/gizmon/gz_msgbox/wiki/%E8%A1%A8%E7%A4%BA%E4%BE%8B
+動画： https://youtu.be/x2PEBwvjnV4
 
 
 細かいところは 別 Wiki もどうぞ。
