@@ -2,8 +2,19 @@ Welcome to the gz_msgbox wiki!
 
 AutoCAD や AutoLISP と DCL が利用可能な互換 CAD （AresCAD, BricsCAD, GstarCAD, IJCAD, IntelliCAD系）で使える各種のメッセージボックス関数たちです。
 AutoLISP からダイアログ表示するには DCL ファイルを呼び出しするが常道ですが、処理の仕方や DCL の記述の仕方が初心者にはわかりにくいのでそのあたりを補助します。
+まぁあれです。VBAっぽく使える、メッセージ表示ないん？っていう人向けの関数。
 
 なお、gz:lspbrowsefolder と GZ:popup は VL関数が使えない CAD では使えません。
+
+***
+discription
+Various message box functions for AutoCAD and compatible CAD (AresCAD, BricsCAD, GstarCAD, IJCAD, IntelliCAD, etc.) where AutoLISP and DCL are available.
+The usual way to display dialogs from AutoLISP is to call a DCL file, but it is difficult for beginners to understand how to process and write DCL, so this section helps with that.
+Well, you know, it can be used like VBA, but without the message display? This is a function for people who want to use it like VBA.
+
+Note that gz:lspbrowsefolder and gz:popup cannot be used in CAD where VL functions are not available.
+
+***
 
 ***
 ダイアログの種類 --- 対応する関数
